@@ -1,0 +1,36 @@
+{
+  "method": "sigmoid",
+  "fit_on": "validation",
+  "test_before": {
+    "brier": 0.20775336027145386,
+    "log_loss": 0.6001125574111938,
+    "ece": 0.22675197623497617,
+    "mean_predicted": 0.4343779385089874
+  },
+  "test_after": {
+    "brier": 0.15133121554814769,
+    "log_loss": 0.4681249978238392,
+    "ece": 0.037863385183387624,
+    "mean_predicted": 0.24548934977712342
+  },
+  "alternatives_test_after": {
+    "sigmoid": {
+      "brier": 0.15133121554814769,
+      "log_loss": 0.4681249978238392,
+      "ece": 0.037863385183387624,
+      "mean_predicted": 0.24548934977712342
+    },
+    "isotonic": {
+      "brier": 0.1513599157818707,
+      "log_loss": 0.4722878991953277,
+      "ece": 0.037396386796752466,
+      "mean_predicted": 0.24502235139048828
+    }
+  },
+  "distinct_pd_values_test": {
+    "sigmoid": 21511,
+    "isotonic": 112
+  },
+  "note": "sigmoid cho PD liên tục theo từng hồ sơ; isotonic dạng bậc thang nên nhiều hồ sơ cùng một PD.",
+  "observed_default_rate_test": 0.2076259645937358
+}

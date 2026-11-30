@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Credit Default Risk · LendingClub</title>
+<style>
+:root{--bg:#eef1f4;--panel:#fff;--ink:#14213d;--muted:#5b6780;--line:#d9dfe7;--risk:#b83227;--ok:#1f7a6d;--warn:#c98a12}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,sans-serif}
+.app{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.side{background:var(--ink);color:#e8ecf3;padding:24px 16px}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.2;margin:0 6px 4px}
+.sub{font-size:12px;color:#9fb0cc;margin:0 6px 24px}
+.nav div{padding:10px 12px;border-radius:8px;font-size:14px;color:#c4cfe2}
+.nav .active{background:rgba(255,255,255,.1);color:#fff;box-shadow:inset 3px 0 0 #f0b429}
+.model{margin-top:24px;padding:12px;border:1px solid rgba(255,255,255,.18);border-radius:8px;font-size:13px}
+.model b{display:block;margin-top:4px;font-size:15px}
+main{padding:40px 48px;max-width:1280px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:44px;line-height:1.08;letter-spacing:-1px;margin:0 0 12px;max-width:720px}
+.lead{color:var(--muted);font-size:15px;line-height:1.6;max-width:640px;margin:0 0 28px}
+.top{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px}
+.gauge{display:flex;align-items:baseline;gap:10px}
+.gauge .n{font-family:Georgia,serif;font-size:64px;color:var(--risk)}
+.gauge span{color:var(--muted);font-size:14px}
+.meter{height:10px;border-radius:5px;background:linear-gradient(90deg,var(--ok),var(--warn),var(--risk));margin:14px 0 6px;position:relative}
+.meter i{position:absolute;left:34%;top:-4px;width:4px;height:18px;background:var(--ink);border-radius:2px}
+.scale{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+h2{font-size:16px;margin:0 0 14px}
+.row{display:grid;grid-template-columns:130px 1fr 52px;gap:10px;align-items:center;margin:12px 0;font-size:13px;color:var(--muted)}
+.bar{height:8px;background:#e6eaf0;border-radius:4px}.bar i{display:block;height:100%;border-radius:4px;background:#8b97ad;width:0}
+.row .v{text-align:right;color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.card h3{font-size:15px;margin:0 0 6px}.card p{margin:0;font-size:13px;line-height:1.5;color:var(--muted)}
+.card .v{font-family:Georgia,serif;font-size:26px;margin-bottom:6px}
+.btn{display:inline-block;margin-top:24px;padding:12px 20px;background:var(--ink);color:#fff;border-radius:8px;font-size:14px;font-weight:600}
+@media(max-width:960px){.app{grid-template-columns:1fr}.side{display:none}.top{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}main{padding:24px}h1{font-size:34px}}
+</style></head>
+<body><div class="app">
+<aside class="side">
+<p class="brand">Rủi ro vỡ nợ tín dụng</p><p class="sub">Nhóm 7 · DHKL18A2HN</p>
+<div class="nav"><div class="active">Tổng quan</div><div>Chấm điểm hồ sơ vay</div><div>Kịch bản: DTI &amp; kinh nghiệm</div><div>EDA: vai trò của DTI</div><div>So sánh mô hình</div><div>Phân tích rủi ro</div><div>Expected Loss</div><div>Dữ liệu &amp; kiểm soát leakage</div></div>
+<div class="model">Mô hình đề xuất<b>Chờ chạy pipeline</b></div>
+</aside>
+<main>
+<h1>Hạng A nhưng DTI cao: rủi ro thay đổi bao nhiêu?</h1>
+<p class="lead">Nhập thông tin một khoản vay LendingClub để xem xác suất vỡ nợ (PD), các yếu tố đẩy rủi ro lên hoặc xuống, và tổn thất kỳ vọng tương ứng.</p>
+<div class="top">
+<section class="box"><h2>Xác suất vỡ nợ của hồ sơ mẫu</h2>
+<div class="gauge"><div class="n">—</div><span>PD · điền sau khi huấn luyện</span></div>
+<div class="meter"><i></i></div><div class="scale"><span>Thấp</span><span>Trung bình</span><span>Cao</span></div></section>
+<section class="box"><h2>So sánh mô hình trên tập test</h2>
+<div class="row">LogisticRegression<div class="bar"><i></i></div><div class="v">AUC —</div></div>
+<div class="row">Random Forest<div class="bar"><i></i></div><div class="v">AUC —</div></div>
+<div class="row">LightGBM<div class="bar"><i></i></div><div class="v">AUC —</div></div>
+<div class="row">Mô hình được chọn<div class="bar"><i></i></div><div class="v">AUC —</div></div></section>
+</div>
+<div class="cards">
+<div class="box card"><div class="v">—</div><h3>Information Value</h3><p>Biến nào phân biệt tốt giữa khoản vay trả đủ và vỡ nợ.</p></div>
+<div class="box card"><div class="v">—</div><h3>Ý nghĩa thống kê</h3><p>Hệ số hồi quy và p-value của các biến chính.</p></div>
+<div class="box card"><div class="v">—</div><h3>Vintage</h3><p>Tỷ lệ vỡ nợ lũy kế theo tháng cấp vay.</p></div>
+<div class="box card"><div class="v">—</div><h3>Expected Loss</h3><p>PD × LGD × EAD theo khung Basel.</p></div>
+</div>
+<div class="btn">Chấm điểm một hồ sơ vay</div>
+</main></div></body></html>

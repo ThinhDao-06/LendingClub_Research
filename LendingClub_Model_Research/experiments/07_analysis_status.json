@@ -1,0 +1,15 @@
+{
+  "feature_profile": "ok",
+  "calibration": "ok",
+  "feature_ablation": "ok",
+  "woe_iv_scorecard": "ok",
+  "statistical_inference": "ok",
+  "vintage": "ok",
+  "expected_loss": "ok",
+  "approval_strategy": "ok",
+  "metrics_by_period": "ok",
+  "eda_dti": "ok",
+  "scenarios_and_dti_sweep": "ok",
+  "baseline_ladder": "ok",
+  "dti_stress_and_cutoff": "ok"
+}

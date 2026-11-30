@@ -1,0 +1,16 @@
+{
+  "n_obs": 104826,
+  "pseudo_r2": 0.093225484587798,
+  "log_likelihood": -45910.73804150377,
+  "lr_test_p_value": 0.0,
+  "dropped_collinear": [
+    "funded_amnt",
+    "funded_amnt_inv",
+    "installment",
+    "fico_range_high",
+    "fico_mid",
+    "dti_increase",
+    "log_annual_inc"
+  ],
+  "converged": true
+}

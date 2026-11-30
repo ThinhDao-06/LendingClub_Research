@@ -1,0 +1,2 @@
+# Tuỳ chọn: chỉ cần khi bật include_catboost: true trong configs/config.yaml
+catboost>=1.2

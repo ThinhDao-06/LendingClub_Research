@@ -1,0 +1,55 @@
+variable,iv,strength
+sub_grade,0.5121421210958716,rất mạnh (cần kiểm tra leakage)
+grade,0.47768433407643374,mạnh
+int_rate,0.45567595066074784,mạnh
+term,0.2415778958499675,trung bình
+fico_range_low,0.11819468126841229,trung bình
+fico_range_high,0.11819468126841229,trung bình
+fico_mid,0.11819468126841229,trung bình
+loan_to_income,0.11376976995694463,trung bình
+dti_after_loan,0.11036933414080359,trung bình
+dti,0.07515163824293916,yếu
+dti_increase,0.07501532465605773,yếu
+installment_to_income,0.07482929703602384,yếu
+symlog_disposable_income,0.058774635701042605,yếu
+verification_status,0.05117397721482259,yếu
+avg_cur_bal,0.049135413639983666,yếu
+tot_cur_bal,0.040213764478148936,yếu
+symlog_revol_bal_minus_loan,0.03991924910044784,yếu
+inq_last_6mths,0.03673881850829086,yếu
+mort_acc,0.03219524555844482,yếu
+log_annual_inc,0.03144322386682791,yếu
+annual_inc,0.03144322386682791,yếu
+percent_bc_gt_75,0.030925509915542333,yếu
+total_rev_hi_lim,0.030164603017557814,yếu
+bc_util,0.028480126214332442,yếu
+funded_amnt,0.028054517103612422,yếu
+funded_amnt_inv,0.028008451583990387,yếu
+log_loan_amnt,0.027901497230272992,yếu
+loan_amnt,0.027901497230272992,yếu
+mo_sin_old_rev_tl_op,0.025276691731168893,yếu
+home_ownership,0.02482748055369646,yếu
+revol_util,0.022432592567226798,yếu
+installment,0.02233950794652713,yếu
+purpose,0.015345349938083883,không có giá trị
+num_op_rev_tl,0.014228091132634887,không có giá trị
+mo_sin_old_il_acct,0.009207300873842791,không có giá trị
+credit_history_years,0.008679214361083522,không có giá trị
+emp_length_years,0.0075060852081859164,không có giá trị
+open_acc,0.006992367859008053,không có giá trị
+num_bc_tl,0.006679087132999094,không có giá trị
+tot_coll_amt,0.006647393798594026,không có giá trị
+addr_state,0.006637331189043779,không có giá trị
+pub_rec,0.006561773545420939,không có giá trị
+revol_bal,0.0029172527116236887,không có giá trị
+log_revol_bal,0.0029172527116236887,không có giá trị
+initial_list_status,0.001171262331873608,không có giá trị
+delinq_2yrs,0.0010571002365535552,không có giá trị
+total_acc,0.000979787676059695,không có giá trị
+disbursement_method,0.0008927019632936021,không có giá trị
+application_type,0.0003265989867430421,không có giá trị
+high_dti_flag,0.00026732488909268824,không có giá trị
+pub_rec_bankruptcies,7.631093219993882e-05,không có giá trị
+tax_liens,5.6068652560187824e-05,không có giá trị
+collections_12_mths_ex_med,3.3705983062676256e-05,không có giá trị
+acc_now_delinq,0.0,không có giá trị

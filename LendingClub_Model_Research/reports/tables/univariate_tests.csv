@@ -1,0 +1,55 @@
+variable,type,test,statistic,effect_size,p_value
+int_rate,numeric,univariate ROC-AUC,0.6853716841035589,0.37074336820711773,
+sub_grade,categorical,chi-square,7664.654284654978,0.27040316979636925,0.0
+grade,categorical,chi-square,7239.18947363565,0.26279098624576513,0.0
+term,categorical,chi-square,4362.391415549761,0.2039988917073083,0.0
+loan_to_income,numeric,univariate ROC-AUC,0.5966273901865761,0.19325478037315214,
+dti_after_loan,numeric,univariate ROC-AUC,0.5953472931768182,0.19069458635363645,
+fico_range_low,numeric,univariate ROC-AUC,0.4078761843033605,0.18424763139327904,
+fico_range_high,numeric,univariate ROC-AUC,0.4078761843033605,0.18424763139327904,
+fico_mid,numeric,univariate ROC-AUC,0.4078761843033605,0.18424763139327904,
+dti,numeric,univariate ROC-AUC,0.5785428836357108,0.15708576727142165,
+installment_to_income,numeric,univariate ROC-AUC,0.5782705433167125,0.15654108663342492,
+dti_increase,numeric,univariate ROC-AUC,0.5782276818260432,0.15645536365208645,
+symlog_disposable_income,numeric,univariate ROC-AUC,0.4312077966564391,0.1375844066871218,
+avg_cur_bal,numeric,univariate ROC-AUC,0.4484129929485966,0.1031740141028068,
+inq_last_6mths,numeric,univariate ROC-AUC,0.5504891661478746,0.10097833229574915,
+log_annual_inc,numeric,univariate ROC-AUC,0.45076989636014947,0.09846020727970106,
+annual_inc,numeric,univariate ROC-AUC,0.45076989636014947,0.09846020727970106,
+symlog_revol_bal_minus_loan,numeric,univariate ROC-AUC,0.4518168918180897,0.09636621636382059,
+percent_bc_gt_75,numeric,univariate ROC-AUC,0.5470264059300389,0.09405281186007786,
+funded_amnt,numeric,univariate ROC-AUC,0.5466404732788324,0.09328094655766472,
+log_loan_amnt,numeric,univariate ROC-AUC,0.5465389303548482,0.09307786070969648,
+loan_amnt,numeric,univariate ROC-AUC,0.5465389303548482,0.09307786070969648,
+mort_acc,numeric,univariate ROC-AUC,0.45346406229899305,0.09307187540201389,
+bc_util,numeric,univariate ROC-AUC,0.5464079145683779,0.09281582913675579,
+funded_amnt_inv,numeric,univariate ROC-AUC,0.5463794844081156,0.09275896881623114,
+verification_status,categorical,chi-square,766.2357997681464,0.08549618034468032,4.111593416411916e-167
+mo_sin_old_rev_tl_op,numeric,univariate ROC-AUC,0.4581365913312143,0.08372681733757137,
+revol_util,numeric,univariate ROC-AUC,0.5403743420967747,0.08074868419354941,
+tot_cur_bal,numeric,univariate ROC-AUC,0.45980075386004393,0.08039849227991214,
+total_rev_hi_lim,numeric,univariate ROC-AUC,0.4599791323287335,0.080041735342533,
+home_ownership,categorical,chi-square,399.1275910764299,0.06170514375299297,4.2933604357025784e-85
+installment,numeric,univariate ROC-AUC,0.5303521943579751,0.060704388715950186,
+purpose,categorical,chi-square,368.96206154268987,0.05932754112586779,7.897548513462544e-71
+num_op_rev_tl,numeric,univariate ROC-AUC,0.5272018314711251,0.054403662942250186,
+credit_history_years,numeric,univariate ROC-AUC,0.47361533021183283,0.05276933957633434,
+addr_state,categorical,chi-square,281.8335136355202,0.05185155802072618,1.9029238154570748e-34
+open_acc,numeric,univariate ROC-AUC,0.523900719879522,0.04780143975904405,
+mo_sin_old_il_acct,numeric,univariate ROC-AUC,0.48364797959511663,0.03270404080976674,
+pub_rec,numeric,univariate ROC-AUC,0.5151446793796913,0.030289358759382656,
+pub_rec_bankruptcies,numeric,univariate ROC-AUC,0.5132170486999659,0.026434097399931744,
+num_bc_tl,numeric,univariate ROC-AUC,0.48974702173836165,0.02050595652327669,
+tot_coll_amt,numeric,univariate ROC-AUC,0.508203162496601,0.01640632499320205,
+high_dti_flag,numeric,univariate ROC-AUC,0.5078096710148162,0.015619342029632444,
+revol_bal,numeric,univariate ROC-AUC,0.4929972992819689,0.014005401436062215,
+log_revol_bal,numeric,univariate ROC-AUC,0.4929972992819689,0.014005401436062215,
+delinq_2yrs,numeric,univariate ROC-AUC,0.5067894851003288,0.01357897020065768,
+emp_length_years,numeric,univariate ROC-AUC,0.49322055479791077,0.013558890404178459,
+initial_list_status,categorical,chi-square,18.64964939486245,0.013338310675992629,1.570761553369101e-05
+disbursement_method,categorical,chi-square,16.005382431227044,0.01235658670010054,6.316265788890385e-05
+application_type,categorical,chi-square,5.200825469936949,0.00704371268885275,0.022576164649569314
+total_acc,numeric,univariate ROC-AUC,0.4965787052514663,0.006842589497067397,
+collections_12_mths_ex_med,numeric,univariate ROC-AUC,0.5016534080000481,0.003306816000096191,
+tax_liens,numeric,univariate ROC-AUC,0.5014136826629205,0.002827365325841047,
+acc_now_delinq,numeric,univariate ROC-AUC,0.5001890315569311,0.000378063113862126,

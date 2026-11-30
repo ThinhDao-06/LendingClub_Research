@@ -1,0 +1,633 @@
+{
+  "features": [
+    "loan_amnt",
+    "funded_amnt",
+    "funded_amnt_inv",
+    "int_rate",
+    "installment",
+    "annual_inc",
+    "dti",
+    "delinq_2yrs",
+    "fico_range_low",
+    "fico_range_high",
+    "inq_last_6mths",
+    "open_acc",
+    "pub_rec",
+    "revol_bal",
+    "revol_util",
+    "total_acc",
+    "collections_12_mths_ex_med",
+    "acc_now_delinq",
+    "tot_coll_amt",
+    "tot_cur_bal",
+    "total_rev_hi_lim",
+    "mort_acc",
+    "pub_rec_bankruptcies",
+    "tax_liens",
+    "num_bc_tl",
+    "num_op_rev_tl",
+    "avg_cur_bal",
+    "bc_util",
+    "percent_bc_gt_75",
+    "mo_sin_old_il_acct",
+    "mo_sin_old_rev_tl_op",
+    "fico_mid",
+    "emp_length_years",
+    "credit_history_years",
+    "loan_to_income",
+    "installment_to_income",
+    "dti_after_loan",
+    "dti_increase",
+    "symlog_disposable_income",
+    "log_annual_inc",
+    "log_loan_amnt",
+    "log_revol_bal",
+    "symlog_revol_bal_minus_loan",
+    "high_dti_flag",
+    "term",
+    "grade",
+    "sub_grade",
+    "home_ownership",
+    "verification_status",
+    "purpose",
+    "addr_state",
+    "initial_list_status",
+    "application_type",
+    "disbursement_method"
+  ],
+  "profile": {
+    "numeric": {
+      "loan_amnt": {
+        "min": 700.0,
+        "p05": 3500.0,
+        "p25": 8000.0,
+        "median": 12000.0,
+        "p75": 20000.0,
+        "p95": 31975.0,
+        "max": 40000.0
+      },
+      "funded_amnt": {
+        "min": 700.0,
+        "p05": 3500.0,
+        "p25": 8000.0,
+        "median": 12000.0,
+        "p75": 20000.0,
+        "p95": 31825.0,
+        "max": 40000.0
+      },
+      "funded_amnt_inv": {
+        "min": 0.0,
+        "p05": 3500.0,
+        "p25": 8000.0,
+        "median": 12000.0,
+        "p75": 20000.0,
+        "p95": 31818.75,
+        "max": 40000.0
+      },
+      "int_rate": {
+        "min": 5.32,
+        "p05": 6.49,
+        "p25": 9.67,
+        "median": 12.69,
+        "p75": 15.77,
+        "p95": 20.99,
+        "max": 28.99
+      },
+      "installment": {
+        "min": 4.93,
+        "p05": 116.24,
+        "p25": 253.18,
+        "median": 378.2,
+        "p75": 575.4575,
+        "p95": 933.84,
+        "max": 1428.7
+      },
+      "annual_inc": {
+        "min": 0.0,
+        "p05": 28000.0,
+        "p25": 45000.0,
+        "median": 65000.0,
+        "p75": 90000.0,
+        "p95": 151000.0,
+        "max": 9550000.0
+      },
+      "dti": {
+        "min": 0.0,
+        "p05": 5.14,
+        "p25": 11.86,
+        "median": 17.63,
+        "p75": 23.96,
+        "p95": 32.83,
+        "max": 88.21
+      },
+      "delinq_2yrs": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 2.0,
+        "max": 18.0
+      },
+      "fico_range_low": {
+        "min": 660.0,
+        "p05": 660.0,
+        "p25": 670.0,
+        "median": 690.0,
+        "p75": 710.0,
+        "p95": 755.0,
+        "max": 845.0
+      },
+      "fico_range_high": {
+        "min": 664.0,
+        "p05": 664.0,
+        "p25": 674.0,
+        "median": 694.0,
+        "p75": 714.0,
+        "p95": 759.0,
+        "max": 850.0
+      },
+      "inq_last_6mths": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 1.0,
+        "p95": 3.0,
+        "max": 8.0
+      },
+      "open_acc": {
+        "min": 1.0,
+        "p05": 5.0,
+        "p25": 8.0,
+        "median": 11.0,
+        "p75": 14.0,
+        "p95": 21.0,
+        "max": 90.0
+      },
+      "pub_rec": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 1.0,
+        "max": 28.0
+      },
+      "revol_bal": {
+        "min": 0.0,
+        "p05": 1972.0,
+        "p25": 6314.0,
+        "median": 11602.0,
+        "p75": 20451.5,
+        "p95": 43713.5,
+        "max": 2560703.0
+      },
+      "revol_util": {
+        "min": 0.0,
+        "p05": 13.2,
+        "p25": 36.7,
+        "median": 55.1,
+        "p75": 73.0,
+        "p95": 92.3,
+        "max": 165.8
+      },
+      "total_acc": {
+        "min": 2.0,
+        "p05": 9.0,
+        "p25": 17.0,
+        "median": 24.0,
+        "p75": 32.0,
+        "p95": 47.0,
+        "max": 156.0
+      },
+      "collections_12_mths_ex_med": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "max": 5.0
+      },
+      "acc_now_delinq": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "max": 5.0
+      },
+      "tot_coll_amt": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 669.0,
+        "max": 113384.0
+      },
+      "tot_cur_bal": {
+        "min": 0.0,
+        "p05": 9024.7,
+        "p25": 29357.5,
+        "median": 78318.0,
+        "p75": 207537.5,
+        "p95": 426508.7,
+        "max": 3840795.0
+      },
+      "total_rev_hi_lim": {
+        "min": 0.0,
+        "p05": 6000.0,
+        "p25": 13800.0,
+        "median": 23500.0,
+        "p75": 39800.0,
+        "p95": 83800.0,
+        "max": 9999999.0
+      },
+      "mort_acc": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 1.0,
+        "p75": 3.0,
+        "p95": 6.0,
+        "max": 47.0
+      },
+      "pub_rec_bankruptcies": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 1.0,
+        "max": 9.0
+      },
+      "tax_liens": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "max": 27.0
+      },
+      "num_bc_tl": {
+        "min": 0.0,
+        "p05": 2.0,
+        "p25": 5.0,
+        "median": 7.0,
+        "p75": 11.0,
+        "p95": 17.0,
+        "max": 70.0
+      },
+      "num_op_rev_tl": {
+        "min": 0.0,
+        "p05": 3.0,
+        "p25": 5.0,
+        "median": 7.0,
+        "p75": 10.0,
+        "p95": 17.0,
+        "max": 83.0
+      },
+      "avg_cur_bal": {
+        "min": 0.0,
+        "p05": 1150.0,
+        "p25": 3110.0,
+        "median": 7235.0,
+        "p75": 18479.5,
+        "p95": 42489.20000000001,
+        "max": 300735.0
+      },
+      "bc_util": {
+        "min": 0.0,
+        "p05": 12.4,
+        "p25": 43.0,
+        "median": 67.3,
+        "p75": 87.0,
+        "p95": 98.3,
+        "max": 204.6
+      },
+      "percent_bc_gt_75": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 16.7,
+        "median": 50.0,
+        "p75": 80.0,
+        "p95": 100.0,
+        "max": 100.0
+      },
+      "mo_sin_old_il_acct": {
+        "min": 0.0,
+        "p05": 33.0,
+        "p25": 99.0,
+        "median": 129.0,
+        "p75": 153.0,
+        "p95": 213.0,
+        "max": 478.0
+      },
+      "mo_sin_old_rev_tl_op": {
+        "min": 7.0,
+        "p05": 58.0,
+        "p25": 119.0,
+        "median": 167.0,
+        "p75": 233.0,
+        "p95": 365.0,
+        "max": 775.0
+      },
+      "fico_mid": {
+        "min": 662.0,
+        "p05": 662.0,
+        "p25": 672.0,
+        "median": 692.0,
+        "p75": 712.0,
+        "p95": 757.0,
+        "max": 847.5
+      },
+      "emp_length_years": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 3.0,
+        "median": 6.0,
+        "p75": 10.0,
+        "p95": 10.0,
+        "max": 10.0
+      },
+      "credit_history_years": {
+        "min": 3.077344284736482,
+        "p05": 6.412046543463381,
+        "p25": 11.249828884325805,
+        "median": 14.833675564681725,
+        "p75": 20.084873374401095,
+        "p95": 30.830937713894592,
+        "max": 65.41273100616016
+      },
+      "loan_to_income": {
+        "min": 0.0007458333333333334,
+        "p05": 0.056,
+        "p25": 0.12836031218384159,
+        "median": 0.2,
+        "p75": 0.29333333333333333,
+        "p95": 0.42,
+        "max": 2.7777777777777777
+      },
+      "installment_to_income": {
+        "min": 0.00028001999999999997,
+        "p05": 0.021913632,
+        "p25": 0.04791269381598793,
+        "median": 0.073776,
+        "p75": 0.10569571428571428,
+        "p95": 0.15524842909090908,
+        "max": 0.8924380952380951
+      },
+      "dti_after_loan": {
+        "min": 0.14623706806282724,
+        "p05": 10.2183,
+        "p25": 18.477714285714285,
+        "median": 25.54655670103093,
+        "p75": 33.1524,
+        "p95": 43.56890785922785,
+        "max": 115.62839999999998
+      },
+      "dti_increase": {
+        "min": 0.028002,
+        "p05": 2.1913599999999995,
+        "p25": 4.79121568627451,
+        "median": 7.377507324768988,
+        "p75": 10.569299999999998,
+        "p95": 15.524160000000002,
+        "max": 64.851875
+      },
+      "symlog_disposable_income": {
+        "min": -5.225621217815265,
+        "p05": 7.333221687460137,
+        "p25": 7.886415932280341,
+        "median": 8.265298594870266,
+        "p75": 8.654764329935071,
+        "p95": 9.260658891424974,
+        "max": 13.585682880064631
+      },
+      "log_annual_inc": {
+        "min": 0.0,
+        "p05": 10.239995502805316,
+        "p25": 10.714439990727769,
+        "median": 11.082157933374816,
+        "p75": 11.407576060361786,
+        "p95": 11.92504173829169,
+        "max": 16.072051817168948
+      },
+      "log_loan_amnt": {
+        "min": 6.55250788703459,
+        "p05": 8.160803920954665,
+        "p25": 8.987321812850125,
+        "median": 9.392745258631441,
+        "p75": 9.90353755128617,
+        "p95": 10.37274090039116,
+        "max": 10.596659732783579
+      },
+      "log_revol_bal": {
+        "min": 0.0,
+        "p05": 7.587310506022615,
+        "p25": 8.750683034784592,
+        "median": 9.359018964347545,
+        "p75": 9.925860402491349,
+        "p95": 10.685435132061762,
+        "max": 14.755792778650177
+      },
+      "symlog_revol_bal_minus_loan": {
+        "min": -10.560230051202273,
+        "p05": -9.621505868208473,
+        "p25": -8.521384396034705,
+        "median": -6.238324625039508,
+        "p75": 8.491670234185152,
+        "p95": 10.133696080724908,
+        "max": 14.745508515113851
+      },
+      "high_dti_flag": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "max": 1.0
+      }
+    },
+    "categorical": {
+      "term": {
+        "mode": "36",
+        "values": [
+          "36",
+          "60"
+        ]
+      },
+      "grade": {
+        "mode": "B",
+        "values": [
+          "B",
+          "C",
+          "A",
+          "D",
+          "E",
+          "F",
+          "G"
+        ]
+      },
+      "sub_grade": {
+        "mode": "B3",
+        "values": [
+          "B3",
+          "B4",
+          "C1",
+          "C2",
+          "B2",
+          "B5",
+          "C3",
+          "C4",
+          "A5",
+          "B1",
+          "C5",
+          "A4",
+          "D1",
+          "D2",
+          "A1",
+          "A3",
+          "D3",
+          "A2",
+          "D4",
+          "D5"
+        ]
+      },
+      "home_ownership": {
+        "mode": "MORTGAGE",
+        "values": [
+          "MORTGAGE",
+          "RENT",
+          "OWN",
+          "OTHER",
+          "NONE"
+        ]
+      },
+      "verification_status": {
+        "mode": "Source Verified",
+        "values": [
+          "Source Verified",
+          "Verified",
+          "Not Verified"
+        ]
+      },
+      "purpose": {
+        "mode": "debt_consolidation",
+        "values": [
+          "debt_consolidation",
+          "credit_card",
+          "home_improvement",
+          "other",
+          "major_purchase",
+          "small_business",
+          "car",
+          "medical",
+          "moving",
+          "vacation",
+          "house",
+          "wedding",
+          "renewable_energy",
+          "educational"
+        ]
+      },
+      "addr_state": {
+        "mode": "CA",
+        "values": [
+          "CA",
+          "NY",
+          "TX",
+          "FL",
+          "IL",
+          "NJ",
+          "PA",
+          "OH",
+          "GA",
+          "VA",
+          "NC",
+          "MI",
+          "AZ",
+          "MD",
+          "MA",
+          "WA",
+          "CO",
+          "MN",
+          "MO",
+          "IN"
+        ]
+      },
+      "initial_list_status": {
+        "mode": "w",
+        "values": [
+          "w",
+          "f"
+        ]
+      },
+      "application_type": {
+        "mode": "Individual",
+        "values": [
+          "Individual",
+          "Joint App"
+        ]
+      },
+      "disbursement_method": {
+        "mode": "Cash",
+        "values": [
+          "Cash",
+          "DirectPay"
+        ]
+      }
+    }
+  },
+  "by_grade": {
+    "A": {
+      "share": 0.18052773166962394,
+      "default_rate": 0.057176072711900235,
+      "int_rate": 7.26,
+      "fico_mid": 722.0
+    },
+    "B": {
+      "share": 0.2929902886688417,
+      "default_rate": 0.12392146647999218,
+      "int_rate": 10.99,
+      "fico_mid": 692.0
+    },
+    "C": {
+      "share": 0.2744261919752733,
+      "default_rate": 0.21031042513991727,
+      "int_rate": 13.98,
+      "fico_mid": 682.0
+    },
+    "D": {
+      "share": 0.14872264514528838,
+      "default_rate": 0.2836433611289288,
+      "int_rate": 17.27,
+      "fico_mid": 677.0
+    },
+    "E": {
+      "share": 0.07254879514624235,
+      "default_rate": 0.37659434582511503,
+      "int_rate": 19.99,
+      "fico_mid": 677.0
+    },
+    "F": {
+      "share": 0.02450727872855971,
+      "default_rate": 0.44608797197353056,
+      "int_rate": 23.99,
+      "fico_mid": 677.0
+    },
+    "G": {
+      "share": 0.006277068666170607,
+      "default_rate": 0.4787234042553192,
+      "int_rate": 25.89,
+      "fico_mid": 672.0
+    }
+  },
+  "train_rows": 104826,
+  "train_default_rate": 0.18778738099326503
+}

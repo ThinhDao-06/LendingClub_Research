@@ -1,0 +1,32 @@
+{
+  "LogisticRegression": {
+    "validation_average_precision": 0.4276705729260689,
+    "validation_threshold_score": 0.47913500876680304,
+    "threshold": 0.4599999999999999,
+    "fit_seconds": 16.75
+  },
+  "RandomForest": {
+    "validation_average_precision": 0.42585550444665077,
+    "validation_threshold_score": 0.47644713940823086,
+    "threshold": 0.42999999999999994,
+    "fit_seconds": 26.03
+  },
+  "DeepNet": {
+    "validation_average_precision": 0.42604801477474136,
+    "validation_threshold_score": 0.47567766016031326,
+    "threshold": 0.35999999999999993,
+    "fit_seconds": 15.9
+  },
+  "XGBoost": {
+    "validation_average_precision": 0.4385436365302311,
+    "validation_threshold_score": 0.48387651068216964,
+    "threshold": 0.43999999999999995,
+    "fit_seconds": 7.32
+  },
+  "LightGBM": {
+    "validation_average_precision": 0.437065778662047,
+    "validation_threshold_score": 0.4820926537098154,
+    "threshold": 0.4699999999999999,
+    "fit_seconds": 5.41
+  }
+}

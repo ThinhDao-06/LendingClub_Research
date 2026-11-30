@@ -1,0 +1,15 @@
+Các giai đoạn được tách thành module độc lập trong `src/` để dễ kiểm tra và tái sử dụng:
+- `data.py`: nạp, chuẩn hóa, lọc target, chọn feature.
+- `splitting.py`: temporal split.
+- `features.py`: preprocessing pipeline.
+- `models/registry.py`: baseline model registry.
+- `tuning.py`: hyperparameter search.
+- `evaluation/metrics.py`: threshold và metrics.
+- `reporting.py`: bảng/biểu đồ/error analysis.
+- `inference.py`: dự đoán dữ liệu mới.
+- `run_pipeline.py`: điều phối toàn bộ.
+- `calibration.py`: hiệu chỉnh xác suất (sigmoid/isotonic) và ECE.
+- `ablation.py`: thí nghiệm bỏ/giữ biến định giá.
+- `credit_risk.py`: WOE/IV, scorecard, vintage, LGD, Expected Loss, công thức Basel.
+- `statistics_tests.py`: hồi quy logit, VIF, kiểm định từng biến.
+- `run_analysis.py`: điều phối phân tích nâng cao (chạy sau `run_pipeline`).

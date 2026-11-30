@@ -1,0 +1,52 @@
+# Danh sách tập dữ liệu NGOÀI để kiểm chứng mô hình (không huấn luyện lại).
+# Đặt file CSV vào data/external/, bật enabled: true, rồi chạy:  python -m src.run_external_validation
+#
+# Cột bắt buộc sau khi ánh xạ: loan_status (hoặc target_column 0/1) và issue_d (ngày cấp vay).
+# Các cột còn lại càng nhiều thì kiểm chứng càng đáng tin; cột thiếu sẽ để trống và được báo trong "feature_coverage".
+# column_map: tên cột trong file ngoài -> tên cột chuẩn của LendingClub.
+# transforms: nhân hệ số và/hoặc cắt giá trị (vd. đổi tháng ra năm, tỷ lệ 0-1 ra phần trăm).
+
+datasets:
+
+  # (1) Ngoài thời gian: cùng nhà cho vay, giai đoạn MỚI hơn giai đoạn đã huấn luyện (vd. LendingClub 2019-2020).
+  #     Dùng bộ LendingClub có giai đoạn mới (tìm trên Kaggle theo từ khoá "Lending Club 2007-2020Q3"); cùng schema nên không cần column_map.
+  - name: lendingclub_newer
+    kind: ngoài thời gian
+    description: LendingClub giai đoạn mới hơn dữ liệu huấn luyện
+    enabled: false
+    path: data/external/lendingclub_newer.csv
+    max_rows: 0
+
+  # (2) Ngoài nguồn: nhà cho vay khác (ví dụ Prosper). Hạng và lãi suất của hai nền tảng KHÔNG tương đương,
+  #     vì vậy kết quả đáng tin nhất là của "no_pricing_model" (mô hình không dùng grade/sub_grade/int_rate).
+  #     Tên cột dưới đây theo mô tả bộ dữ liệu Prosper trên Kaggle và CHƯA được kiểm thử trên file thật:
+  #     hãy mở file của bạn, đối chiếu từng tên cột và sửa lại cho khớp.
+  - name: prosper
+    kind: ngoài nguồn
+    description: Prosper Loan Data (nhà cho vay khác)
+    enabled: false
+    path: data/external/prosperLoanData.csv
+    date_format: "%Y-%m-%d"
+    column_map:
+      LoanStatus: loan_status
+      LoanOriginationDate: issue_d
+      LoanOriginalAmount: loan_amnt
+      MonthlyLoanPayment: installment
+      Term: term
+      StatedMonthlyIncome: annual_inc          # Prosper ghi thu nhập theo THÁNG; nhân 12 ở phần transforms
+      DebtToIncomeRatio: dti
+      EmploymentStatusDuration: emp_length     # tính bằng THÁNG
+      CreditScoreRangeLower: fico_range_low
+      CreditScoreRangeUpper: fico_range_high
+      RevolvingCreditBalance: revol_bal
+      BankcardUtilization: revol_util
+      OpenCreditLines: open_acc
+      InquiriesLast6Months: inq_last_6mths
+      CurrentDelinquencies: delinq_2yrs
+      PublicRecordsLast10Years: pub_rec
+    status_map: {Completed: 0, Defaulted: 1, Chargedoff: 1}
+    transforms:
+      annual_inc: {multiply: 12}               # tháng -> năm
+      dti: {multiply: 100}                     # Prosper: 0.25 = 25%
+      revol_util: {multiply: 100}
+      emp_length: {multiply: 0.0833333, clip: [0, 10]}   # tháng -> năm, cắt ở 10 như LendingClub

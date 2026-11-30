@@ -1,0 +1,43 @@
+{
+  "variables": [
+    "sub_grade",
+    "term",
+    "fico_range_low",
+    "loan_to_income",
+    "dti_after_loan",
+    "symlog_disposable_income",
+    "verification_status",
+    "avg_cur_bal",
+    "tot_cur_bal",
+    "symlog_revol_bal_minus_loan",
+    "inq_last_6mths",
+    "mort_acc",
+    "percent_bc_gt_75",
+    "total_rev_hi_lim",
+    "bc_util"
+  ],
+  "n_variables": 15,
+  "dropped_for_collinearity": [
+    "grade",
+    "int_rate",
+    "fico_range_high",
+    "fico_mid",
+    "dti",
+    "dti_increase",
+    "installment_to_income",
+    "log_annual_inc",
+    "annual_inc"
+  ],
+  "test_roc_auc": 0.6996985637346866,
+  "test_average_precision": 0.35354249557884876,
+  "test_ks": 0.3024236188122641,
+  "test_gini": 0.3993971274693733,
+  "score_min": 439.7110482921209,
+  "score_max": 605.9197174426425,
+  "score_mean": 535.8436965224824,
+  "scaling": {
+    "base_score": 600,
+    "base_odds_good_to_bad": 50,
+    "pdo": 20
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "lgd": 0.8766443977018445,
+  "lgd_method": "ước lượng từ các khoản Charged Off của tập Train",
+  "ead_assumption": "EAD = loan_amnt tại thời điểm cấp (bảo thủ)",
+  "pd_source": "xác suất đã hiệu chỉnh của model cuối cùng trên Test",
+  "basel": "IRB other retail, độ tin cậy 99,9%, sàn PD 0,03%",
+  "portfolio": {
+    "loans": 22030.0,
+    "ead": 318914825.0,
+    "expected_loss": 75076746.76422781,
+    "capital_requirement": 49933674.75608339,
+    "realized_loss": 58994436.629999995,
+    "expected_loss_rate": 0.2354131601258355,
+    "capital_rate": 0.15657370194716846,
+    "realized_loss_rate": 0.18498493016121154
+  }
+}
